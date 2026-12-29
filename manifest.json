@@ -1,0 +1,23 @@
+{
+ "name": "Primavera Router",
+ "short_name": "Primavera",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffcf1a",
+ "theme_color": "#ffcf1a",
+ "description": "An unofficial, taste-ranked guide to Primavera Sound Barcelona 2027",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
