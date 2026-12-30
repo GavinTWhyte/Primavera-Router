@@ -17,6 +17,7 @@ for x in links:
     k=tuple(sorted(x[:2]));bad+=[f'twice {k}'] if k in seen else [];seen.add(k)
 bad+=[str(s) for s in songs if s[0] not in ids or s[2] not in('en','es','ca') or s[3] not in(1,2,3)]
 placed={a['id'] for a in acts if a.get('v')};bad+=[t['id']+': '+s[0] for t in trails for s in t['s'] if s[0] not in placed]
+got={s[0] for t in trails for s in t['s']};bad+=['on no trail: '+i for i in placed-got]
 if len(ids)!=len(acts)+len(fav):bad.append('duplicate id')
 if bad:sys.exit('\n'.join(bad))
 row=lambda l:'[\n'+',\n'.join(json.dumps(x,ensure_ascii=False,separators=(',',':')) for x in l)+'\n]'

@@ -5,8 +5,8 @@ An unofficial map of the Primavera Sound Barcelona 2027 lineup. Pick artists you
 Live: https://gavintwhyte.github.io/Primavera-Router/
 
 - **The week**: a waveform of the five days, one bar per act. Taller is closer to your taste.
-- **Plan**: a few acts to hear each week until June, songs to learn by hiding the words bit by bit, and a comparison with whoever you are going with.
-- **Trails**: twelve genres, each a walk from the easy act to the strange one with a song per stop. Follow one and the ranking leans that way.
+- **Plan**: your schedule by day, a few acts to hear each week until June, songs to learn by hiding the words bit by bit, and a comparison with whoever you are going with.
+- **Trails**: sixteen genres, each a walk from the easy act to the strange one. Play one, follow it so the ranking leans that way, or add it to your schedule.
 - **Map**: who leads to whom, with a reason on every line, and routes between any two acts.
 - **Poster**: the same bill, resized to your taste.
 - **Sets**: full shows, sessions and albums.
