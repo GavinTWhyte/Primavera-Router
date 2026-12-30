@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Primavera Router</title>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Primavera Sound Router</title>
 <meta name="claude:search" content="An unofficial map of the Primavera Sound Barcelona 2027 lineup. Pick artists you love and all 150 acts re-rank: a festival poster re-billed to your taste, a map of who connects to whom with a reason on every line, routes between any two acts, twelve-track listening queues and full sets. A yellow poster page with a colour for each day and a waveform timeline of the five days across the top.">
 <meta name="description" content="Pick artists you love. The Primavera Sound 2027 lineup re-ranks itself around them, and shows you why.">
 <link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#ffcf1a"><meta name="apple-mobile-web-app-title" content="Primavera"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
@@ -9,7 +9,7 @@
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:150px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Familjen,system-ui,sans-serif;overflow-x:clip;padding-bottom:90px}
 h1,h2,h3{font-family:Anybody,Impact,sans-serif;font-weight:850;font-stretch:88%;line-height:1;letter-spacing:-.01em;margin:0;text-wrap:balance}
-h1{font-size:clamp(26px,8.1vw,103px);font-stretch:110%;white-space:nowrap;line-height:.95}h2{font-size:clamp(30px,5.4vw,52px)}h3{font-size:23px}
+h1{font-size:clamp(24px,8.2vw,106px);font-stretch:72%;white-space:nowrap;line-height:.95}h2{font-size:clamp(30px,5.4vw,52px)}h3{font-size:23px}
 p{margin:8px 0;max-width:64ch}.m{color:var(--mut);font-size:15px}a{color:inherit;text-underline-offset:3px}
 button,select,textarea,input{color:inherit;font-family:inherit;font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .in{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}[hidden]{display:none!important}
@@ -83,7 +83,7 @@ nav button{position:relative;white-space:nowrap}nav i{position:absolute;top:3px;
 @media(max-width:480px){#wave span{height:60px}#wave{gap:4px}#wave i{border-radius:0}.tile{flex-basis:172px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
-<header class="in"><h1>Primavera Router</h1></header>
+<header class="in"><h1>Primavera Sound Router</h1></header>
 <div id="rail"><div class="in"><div id="wave" role="group" aria-label="Filter by day"></div><div class="rr"><span id="msg" aria-live="polite"></span><button class="txt" id="clear" hidden>All days</button></div></div></div>
 <main><div class="in" id="shared"></div>
 <section id="v-you" class="in"><div id="tune"></div><div id="pan" hidden><p>Pick a genre or several. The whole week re-ranks.</p><div id="pg" role="group" aria-label="Genres"></div><div class="row" style="margin-top:12px"><button class="b" id="allg">More genres</button><button class="b" id="arts" aria-expanded="false" aria-controls="pa"></button></div><div id="pa" hidden><label>Find an artist<input id="pq" type="search" autocomplete="off" enterkeyhint="search"></label><div class="pick" id="pick" role="group" aria-label="Artists"></div></div></div><div id="top"></div><div class="prog" id="trails"></div><div id="disc"></div><div class="prog" id="twelve"></div><div id="rows"></div></section>

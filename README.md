@@ -1,4 +1,4 @@
-# Primavera Router
+# Primavera Sound Router
 
 An unofficial map of the Primavera Sound Barcelona 2027 lineup. Pick the genres you like, add artists if you want to, and all 150 acts re-rank around them.
 
