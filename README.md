@@ -1,6 +1,6 @@
 # Primavera Router
 
-An unofficial map of the Primavera Sound Barcelona 2027 lineup. Pick artists you love and all 150 acts re-rank around them.
+An unofficial map of the Primavera Sound Barcelona 2027 lineup. Pick the genres you like, add artists if you want to, and all 150 acts re-rank around them.
 
 Live: https://gavintwhyte.github.io/Primavera-Router/
 
@@ -13,7 +13,7 @@ Live: https://gavintwhyte.github.io/Primavera-Router/
 - **Sets**: full shows, sessions and albums.
 - **Taste**: rate acts, then copy a link that carries your picks.
 
-It opens blank. Picks, ratings and pasted words are saved in your browser only.
+It opens blank, on genres rather than names. Picks, ratings and pasted words are saved in your browser only.
 
 ## How it ranks
 
@@ -23,6 +23,6 @@ Links are checked facts (against Spotify credits, Wikipedia or press), facts fro
 
 ## Changing the data
 
-Edit `src/acts.json`, `src/favourites.json` or `src/links.json` `src/songs.json` `src/trails.json` or `src/genres.json`, then run `python3 src/build_data.py`. It stops if anything is malformed. Add new acts, favourites and trails at the end, because shared links depend on the order.
+Edit `src/acts.json`, `src/favourites.json`, `src/links.json`, `src/songs.json`, `src/trails.json` or `src/genres.json`, then run `python3 src/build_data.py`. It stops if anything is malformed. Add new acts, favourites and trails at the end, because shared links depend on the order.
 
 No audio, lyrics, artwork or photos are hosted here. Words you paste to practise stay in your browser. The site works offline after one visit. Not connected to Primavera Sound. Fonts: Anybody and Familjen Grotesk, SIL Open Font License.
