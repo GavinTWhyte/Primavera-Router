@@ -6,6 +6,7 @@ Live: https://gavintwhyte.github.io/Primavera-Router/
 
 - **The week**: a waveform of the five days, one bar per act. Taller is closer to your taste.
 - **Plan**: a few acts to hear each week until June, songs to learn by hiding the words bit by bit, and a comparison with whoever you are going with.
+- **Trails**: twelve genres, each a walk from the easy act to the strange one with a song per stop. Follow one and the ranking leans that way.
 - **Map**: who leads to whom, with a reason on every line, and routes between any two acts.
 - **Poster**: the same bill, resized to your taste.
 - **Sets**: full shows, sessions and albums.
@@ -21,6 +22,6 @@ Links are checked facts (against Spotify credits, Wikipedia or press), facts fro
 
 ## Changing the data
 
-Edit `src/acts.json`, `src/favourites.json` or `src/links.json` or `src/songs.json`, then run `python3 src/build_data.py`. It stops if anything is malformed. Add new acts and favourites at the end, because shared links depend on the order.
+Edit `src/acts.json`, `src/favourites.json` or `src/links.json` `src/songs.json` or `src/trails.json`, then run `python3 src/build_data.py`. It stops if anything is malformed. Add new acts, favourites and trails at the end, because shared links depend on the order.
 
 No audio, lyrics, artwork or photos are hosted here. Words you paste to practise stay in your browser. The site works offline after one visit. Not connected to Primavera Sound. Fonts: Anybody and Familjen Grotesk, SIL Open Font License.
